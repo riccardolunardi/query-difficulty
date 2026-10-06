@@ -30,7 +30,7 @@ def parse_sentences(text):
     
     # tokens[0] is everything before "1." (likely empty or headers)
     if tokens[0].strip():
-        # You might want to ignore "---" or titles, but let's log it just in case.
+        # Log unexpected text before the first numbered paraphrase.
         pass 
 
     expected_number = 1
