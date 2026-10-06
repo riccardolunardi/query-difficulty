@@ -1,0 +1,17 @@
+{
+  "model_name": "google/gemma-2-9b-it",
+  "dataset_path": "paras/data/gpt-5/amc_expanded.parquet",
+  "num_examples": 43725,
+  "total_time_seconds": 19783.59671163559,
+  "throughput_examples_per_second": 2.2101643415670433,
+  "total_tokens_generated": 112451471,
+  "avg_tokens_per_output": 321.47361635220125,
+  "tokens_per_second": 5684.076188929914,
+  "max_model_len": null,
+  "temperature": 0.7,
+  "max_tokens": 2048,
+  "self_consistency_n": 8,
+  "self_consistency_seed": 1234,
+  "self_consistency_top_p": 0.95,
+  "self_consistency_top_k": -1
+}

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.env
+.env.*
+.cache/
+*.pkl
+*.joblib
+*.jsonl
+**/checkpoints/
+**/checkpoint-*/
+**/slurm/
+*_debug_*.parquet
+*_debug_*.csv
+*_debug_*.json
+**/backup/
+benchmark/results/**/*.parquet
+analisys/plots/

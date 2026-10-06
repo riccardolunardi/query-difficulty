@@ -1,0 +1,17 @@
+{
+  "model_name": "mistralai/Mistral-7B-Instruct-v0.1",
+  "dataset_path": "paras/data/gpt-5/amc_expanded.parquet",
+  "num_examples": 43725,
+  "total_time_seconds": 18311.495263814926,
+  "throughput_examples_per_second": 2.3878443223806154,
+  "total_tokens_generated": 189428857,
+  "avg_tokens_per_output": 541.5347541452259,
+  "tokens_per_second": 10344.80550445968,
+  "max_model_len": null,
+  "temperature": 0.7,
+  "max_tokens": 2048,
+  "self_consistency_n": 8,
+  "self_consistency_seed": 1234,
+  "self_consistency_top_p": 0.95,
+  "self_consistency_top_k": -1
+}

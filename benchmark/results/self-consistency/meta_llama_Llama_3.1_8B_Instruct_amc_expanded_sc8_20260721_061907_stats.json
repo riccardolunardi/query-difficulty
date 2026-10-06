@@ -1,0 +1,17 @@
+{
+  "model_name": "meta-llama/Llama-3.1-8B-Instruct",
+  "dataset_path": "paras/data/gpt-5/amc_expanded.parquet",
+  "num_examples": 43725,
+  "total_time_seconds": 44610.899453639984,
+  "throughput_examples_per_second": 0.9801416365845612,
+  "total_tokens_generated": 549835412,
+  "avg_tokens_per_output": 1571.8565237278444,
+  "tokens_per_second": 12325.13620514183,
+  "max_model_len": null,
+  "temperature": 0.7,
+  "max_tokens": 2048,
+  "self_consistency_n": 8,
+  "self_consistency_seed": 1234,
+  "self_consistency_top_p": 0.95,
+  "self_consistency_top_k": -1
+}

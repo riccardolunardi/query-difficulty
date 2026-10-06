@@ -1,0 +1,30 @@
+[project]
+name = "difficulty"
+version = "0.1.0"
+description = "Difficulty probe transfer across AMC paraphrases"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "python-dotenv",
+    "statsmodels",
+    "bert-score>=0.3.13",
+    "datasets>=4.5.0",
+    "fastparquet>=2025.12.0",
+    "ipykernel>=7.1.0",
+    "ipywidgets>=8.1.8",
+    "matplotlib>=3.10.8",
+    "openai>=2.16.0",
+    "pandas>=2.3.3",
+    "pyarrow>=23.0.0",
+    "rapidfuzz>=3.14.3",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.17.0",
+    "seaborn>=0.13.2",
+    "sentence-transformers>=5.2.2",
+    "tenacity>=9.1.2",
+    "tiktoken>=0.12.0",
+    "torch>=2.8.0",
+    "tqdm>=4.67.2",
+    "transformer-lens>=2.15.4",
+    "vllm>0.14,<0.15",
+]
